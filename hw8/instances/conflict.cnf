@@ -1,0 +1,6 @@
+c One conflict – max 3 out of 4 clauses can be satisfied
+p cnf 3 4
+1 2 0
+1 -2 0
+-1 2 0
+-1 -2 0
